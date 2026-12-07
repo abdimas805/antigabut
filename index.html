@@ -181,17 +181,17 @@
             
             <!-- Slide 1 -->
             <div class="absolute inset-0 transition-opacity duration-700 ease-in-out flex items-center justify-center p-2" :class="activeSlide === 0 ? 'opacity-100 z-10' : 'opacity-0 z-0'">
-                <img src="assets/images/poster1.jpeg" alt="Poster Promo 1" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+1+Tidak+Ditemukan'">
+                <img src="assets/images/Slide1.png" alt="Slide 1" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+1+Tidak+Ditemukan'">
             </div>
 
             <!-- Slide 2 -->
             <div class="absolute inset-0 transition-opacity duration-700 ease-in-out flex items-center justify-center p-2" :class="activeSlide === 1 ? 'opacity-100 z-10' : 'opacity-0 z-0'">
-                <img src="assets/images/poster2.jpeg" alt="Poster Promo 2" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+2+Tidak+Ditemukan'">
+                <img src="assets/images/Slide2.png" alt="Slide 2" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+2+Tidak+Ditemukan'">
             </div>
 
             <!-- Slide 3 -->
             <div class="absolute inset-0 transition-opacity duration-700 ease-in-out flex items-center justify-center p-2" :class="activeSlide === 2 ? 'opacity-100 z-10' : 'opacity-0 z-0'">
-                <img src="assets/images/poster3.jpeg" alt="Poster Promo 3" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+3+Tidak+Ditemukan'">
+                <img src="assets/images/Slide3.png" alt="Slide 3" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/300x400?text=Poster+3+Tidak+Ditemukan'">
             </div>
 
             <!-- Indikator Dot di bagian bawah poster -->
@@ -304,10 +304,6 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                 <template x-for="product in filteredProducts" :key="product.id">
                     <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-5 shadow-card hover:shadow-card-hover hover:border-seakun-primary/50 transition flex flex-col justify-between relative">
-                        
-                        <span x-show="product.isNew" class="absolute top-4 right-4 px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-950 text-seakun-primary text-[11px] font-bold">
-                            Baru
-                        </span>
 
                         <div>
                             <div class="flex items-center gap-3.5 mb-4">
@@ -429,18 +425,33 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
                     <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Udah langganan Netflix & Spotify di AntiGabutStore, aman banget dan adminnya gercep kalau ada kendala. Pengingat perpanjangannya juga ngebantu!"</p>
-                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Nabila R., Member setia</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">""Lupa gimana caranya bisa kenal sama mimin yg super sabar ini. Awalnya cuma mau Netf*** eh berlanjut yang lain2. Kadang lupa jam tnyain akun bermasalah tp tetep aja ramah. Sering banget direpotin. Prosesnya cepat, g pakai ribet. Rekomen banget deh..."</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Mona Aprilia, Netflix</div>
                 </div>
                 <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
                     <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Skema harganya transparan banget, dibagi rata sesuai jumlah member grup. Jadi gak was-was akun kena hold kayak beli di lapak random."</p>
-                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Dimas P., Member YouTube Family</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Sudah 3 tahun saya langganan Netflix di sini , admin yang ramah dan di jamin Netflix nya aman karena fast respon kalau ada apa-apa 🙏🏻"</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Stella Cicilia, Netflix</div>
                 </div>
                 <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
                     <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Sangat membantu buat mahasiswa & freelancer yang butuh Canva Pro, ChatGPT, dan Google One dengan budget hemat tapi tetap legal."</p>
-                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Sarah A., Member Canva & AI</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Selama Berlanggannan disini Selalu Terbaik yang di kasi dan yakin pasti akan puas dengan pelayanannya, dan yang pasti aman dan bebas hambatan terbaik."</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Alfian Andries, HBO GO</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Sudah tiga tahun saya berlangganan akunbarangstore, adminnya gercep, baik, pokoknya satu kata PUAS Banget,sukses terus ya akunbarengstore🥰"</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Dian Novita, Disney Dan Spotify</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Suka ribet kalo nyari temen langganan buat Spotify, tapi semenjak ada akunbarengstore sekarang gaperlu ribet lagi kalo mau nyari temen buat patungan beli Spotify"</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Bayu Utomo, Spotify</div>
+                </div>
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">★★★★★</div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 italic">"Selama berlangganan ChatGPT disini saya merasa pekerjaan saya menjadi semakin terbantu, dan saya sangat rekomendasikan untuk berlangganan disini karena adminnya ramah dan amanah"</p>
+                    <div class="mt-4 font-heading font-bold text-xs text-slate-900 dark:text-white">— Abraham D, ChatGPT Dan Capcut</div>
                 </div>
             </div>
         </div>
@@ -717,7 +728,7 @@
                         logoUrl: 'https://www.google.com/s2/favicons?domain=netflix.com&sz=128',
                         officialPrice: 'Rp186.000 /bln', 
                         groupSize: '5 Member', 
-                        variants: [{ name: 'User TV Sharing', duration: '1, 2, 3 Bln', price: 'Rp65.000 /bln' }, { name: 'User Sharing (Non TV)', duration: '1, 2, 3 Bln', price: 'Rp55.000 /bln' }] 
+                        variants: [{ name: 'User TV Sharing', duration: '1, 2, 3 Bln', price: 'Rp60.000 /bln' }, { name: 'User Sharing (Non TV)', duration: '1, 2, 3 Bln', price: 'Rp50.000 /bln' }] 
                     },
                     { 
                         id: 'youtube', 
@@ -738,10 +749,13 @@
                         isNew: false, 
                         initial: 'SP', 
                         bgColor: '#1DB954', 
-                        logoUrl: 'https://www.google.com/s2/favicons?domain=spotify.com&sz=128',
+                        logoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg',
                         officialPrice: 'Rp104.900 /bln', 
                         groupSize: '3 Member', 
-                        variants: [{ name: 'Paket Sharing 1 Bulan', duration: '1 Bln', price: 'Rp55.000 / bln' }, { name: 'Paket Sharing 3 Bulan', duration: '3 Bln', price: 'Rp125.000 /3Bln' }] 
+                        variants: [
+                            { name: 'Paket Sharing 1 Bulan', duration: '1 Bln', price: 'Rp55.000 / bln' }, 
+                            { name: 'Paket Sharing 3 Bulan', duration: '3 Bln', price: 'Rp125.000 /3Bln' }
+                        ] 
                     },
                     { 
                         id: 'chatgpt', 
@@ -813,7 +827,21 @@
                         logoUrl: 'https://www.google.com/s2/favicons?domain=capcut.com&sz=128',
                         officialPrice: 'Rp188.000 /bln', 
                         groupSize: '3 Member', 
-                        variants: [{ name: 'Paket Sharing 1 Bulan', duration: '1 Bln', price: 'Rp70.000 /bln' }, { name: 'Paket Sharing 1 Tahun', duration: '1 Thn', price: 'Rp700.000 /thn' }] 
+                        variants: [{ name: 'Paket Sharing 1 Bulan', duration: '1 Bln', price: 'Rp70.000 / bln' }, { name: 'Paket Sharing 1 Tahun', duration: '1 Thn', price: 'Rp700.000 /thn' }] 
+                    },
+                    { 
+                        id: 'hbo', 
+                        name: 'HBO Max', 
+                        category: 'Streaming', 
+                        isNew: false, 
+                        initial: 'HBO Max', 
+                        bgColor: '#0F172A', 
+                        logoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg',
+                        officialPrice: 'Rp119.000 /3bln', 
+                        groupSize: '4 Member', 
+                        variants: [
+                            { name: 'Sharing 1 Bulan', duration: '1 Bln', price: 'Rp45.000 / bln' }
+                        ] 
                     },
                 ],
 
